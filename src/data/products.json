@@ -1,0 +1,206 @@
+[
+    {
+        "id": 1,
+        "name": "Premium Leather Jacket",
+        "category": "Men",
+        "price": 199.99,
+        "image": "/assets/product_jacket.png",
+        "description": "Hand-crafted genuine leather jacket with a modern fit. Perfect for any season.",
+        "material": "100% Genuine Lambskin Leather",
+        "fit": "Regular Fit",
+        "care": "Professional leather clean only",
+        "features": [
+            "Asymmetric zip fastening",
+            "Two side zip pockets",
+            "Fully lined interior",
+            "Snap button lapels"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Floral Summer Dress",
+        "category": "Women",
+        "price": 89.50,
+        "image": "/assets/product_dress.png",
+        "description": "Lightweight and breathable floral dress, designed for elegance and comfort.",
+        "material": "95% Viscose, 5% Elastane",
+        "fit": "Flowy A-Line",
+        "care": "Machine wash cold, air dry",
+        "features": [
+            "V-neck drop",
+            "Adjustable waist tie",
+            "Midi length",
+            "Soft breathable fabric"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Essential Oversized Tee",
+        "category": "Men",
+        "price": 35.00,
+        "image": "/assets/product_tshirt.png",
+        "description": "100% organic cotton oversized t-shirt. The ultimate staple for your wardrobe.",
+        "material": "100% Organic Cotton",
+        "fit": "Oversized / Relaxed",
+        "care": "Machine wash warm, tumble dry low",
+        "features": [
+            "Heavyweight fabric (240gsm)",
+            "Drop shoulder design",
+            "Ribbed crew neck",
+            "Pre-shrunk"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Urban Denim Jeans",
+        "category": "Men",
+        "price": 75.00,
+        "image": "/assets/product_jeans.png",
+        "description": "Slim-fit denim jeans with a slight stretch for maximum comfort and style.",
+        "material": "98% Cotton, 2% Spandex",
+        "fit": "Slim Tapered",
+        "care": "Wash inside out with like colors",
+        "features": [
+            "5-pocket styling",
+            "Zip fly with button closure",
+            "Vintage indigo wash",
+            "Stretch comfort technology"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Silk Evening Gown",
+        "category": "Women",
+        "price": 250.00,
+        "image": "/assets/product_dress.png",
+        "description": "Elegant silk gown for special occasions. Features a sleek silhouette.",
+        "material": "100% Mulberry Silk",
+        "fit": "Slim / Form-fitting",
+        "care": "Dry clean only",
+        "features": [
+            "Floor length",
+            "Hidden back zipper",
+            "Cowl neckline",
+            "Fully lined"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Classic White Sneakers",
+        "category": "Accessories",
+        "price": 120.00,
+        "image": "/assets/product_jacket.png",
+        "description": "Minimalist white sneakers made from premium leather. Goes with everything.",
+        "material": "Full-grain Leather Upper, Rubber Sole",
+        "fit": "True to size",
+        "care": "Wipe clean with damp cloth",
+        "features": [
+            "Handmade construction",
+            "Cushioned insole",
+            "Durable rubber outsole",
+            "Waxed cotton laces"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Streetwear Hoodie",
+        "category": "Men",
+        "price": 65.00,
+        "image": "/assets/men_hoodie.png",
+        "description": "Heavyweight cotton fleece hoodie in charcoal grey. Features embroidered logo.",
+        "material": "80% Cotton, 20% Polyester",
+        "fit": "Boxy Cropped Fit",
+        "care": "Machine wash cold",
+        "features": [
+            "Double-lined hood",
+            "Kangaroo pocket",
+            "Ribbed cuffs and hem",
+            "Embroidered chest detail"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Slim Fit Chinos",
+        "category": "Men",
+        "price": 55.00,
+        "image": "/assets/men_chinos.png",
+        "description": "Versatile beige chinos suitable for office or casual wear.",
+        "material": "97% Cotton, 3% Elastane",
+        "fit": "Slim Fit",
+        "care": "Machine wash warm",
+        "features": [
+            "Wrinkle-resistant fabric",
+            "Welt back pockets",
+            "Belt loops",
+            "Soft-wash finish"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Silk Cowl Neck Blouse",
+        "category": "Women",
+        "price": 110.00,
+        "image": "/assets/women_blouse.png",
+        "description": "Luxurious white silk blouse with a sophisticated drape.",
+        "material": "100% Silk Satin",
+        "fit": "Relaxed drape",
+        "care": "Hand wash or Dry clean",
+        "features": [
+            "Elegant cowl neck",
+            "Long sleeves with button cuffs",
+            "Natural sheen",
+            "French seams"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Rose Pleated Skirt",
+        "category": "Women",
+        "price": 75.00,
+        "image": "/assets/women_skirt.png",
+        "description": "Feminine pastel pink pleated skirt, midi length.",
+        "material": "100% Polyester Chiffon",
+        "fit": "High-waisted",
+        "care": "Gentle machine wash",
+        "features": [
+            "Accordion pleats",
+            "Elastic waistband",
+            "Fully lined",
+            "Midi length"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Minimalist Gold Watch",
+        "category": "Accessories",
+        "price": 185.00,
+        "image": "/assets/accessory_watch.png",
+        "description": "Timeless design with a genuine leather strap and gold casing.",
+        "material": "Stainless Steel, Gold Plated, Leather",
+        "fit": "Adjustable strap",
+        "care": "Water resistant 3ATM",
+        "features": [
+            "Japanese Quartz Movement",
+            "Sapphire crystal glass",
+            "Genuine leather strap",
+            "Ultra-thin case (6mm)"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Signature Leather Tote",
+        "category": "Accessories",
+        "price": 295.00,
+        "image": "/assets/accessory_bag.png",
+        "description": "Spacious and elegant black leather handbag for the modern professional.",
+        "material": "Italian Pebble Grain Leather",
+        "fit": "One Size",
+        "care": "Use leather conditioner",
+        "features": [
+            "Gold-tone hardware",
+            "Internal laptop sleeve",
+            "Detachable shoulder strap",
+            "Protective metal feet"
+        ]
+    }
+]
