@@ -35,7 +35,8 @@ const Footer = () => {
                     </div>
                 </div>
                 <div className="copyright">
-                    &copy; 2024 AURUM Collective. All rights reserved.
+                    {/* &copy; 2024 AURUM Collective. All rights reserved. */}
+                    <p>© {new Date().getFullYear()} AURUM Collective. All rights reserved.</p>
                 </div>
             </div>
         </footer>
